@@ -1,0 +1,17 @@
+{
+  "name": "salon-yoyaku",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ひとりサロン予約帳: 一人営業のサロン向け予約・顧客管理",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js",
+    "test": "node --no-warnings --test test/*.test.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.7",
+    "hono": "^4.6.14"
+  }
+}
