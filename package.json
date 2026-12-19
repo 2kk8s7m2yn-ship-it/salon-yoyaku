@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "description": "ひとりサロン予約帳: 一人営業のサロン向け予約・顧客管理",
-  "engines": { "node": ">=22.5" },
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "start": "node --no-warnings src/server.js",
     "dev": "node --no-warnings --watch src/server.js",
