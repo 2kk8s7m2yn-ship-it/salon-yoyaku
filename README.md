@@ -15,6 +15,14 @@
 
 使用技術：Node.js 22（組み込みの SQLite）、[Hono](https://hono.dev/)、自動テスト23件（`node --test`）
 
+## 画面
+
+| お客さま:メニュー | お客さま:日時 | お客さま:受付完了 | 店主:今日の台帳 |
+|---|---|---|---|
+| ![メニューを選ぶ画面](docs/screenshots/1_menu.png) | ![日時を選ぶ画面](docs/screenshots/2_slots.png) | ![予約の受付完了の画面](docs/screenshots/3_done.png) | ![店主の台帳の画面](docs/screenshots/4_admin.png) |
+
+画面の名前・電話番号・お店はすべて見本のデータです。
+
 ## 動かし方
 
 Node.js 22.5 以上が必要です（組み込みの SQLite を使います）。
